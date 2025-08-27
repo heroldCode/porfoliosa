@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.p~
+.qodo/*
+
+# Django
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media
+/staticfiles
+
+# If you’re using Django's collectstatic
+static/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.myenv/
+.venv/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# dotenv
+.env
+*.env
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+
+# Migrations (optional, if you prefer generating fresh ones)
+# Comment this out if you want to keep migrations in source control
+# */migrations/
+# !*/migrations/__init__.py
+
+# Test / temp files
+*.tmp
+*.bak
+*.swp
